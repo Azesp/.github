@@ -8,6 +8,12 @@
 <!-- Commands, CI links, results and untested areas. -->
 ## Security and compatibility
 ## Risks and rollback
+## Contribution and attribution
+<!-- Append actual contributions; preserve earlier entries. Interactive example: Vikas + ChatGPT, interactive collaboration, user-directed, run ID not applicable. Scheduled example: Azesp Development Agent, scheduled automation, standing authorization, actual run ID or unavailable. Never invent identities, co-authorship or run IDs. -->
+| Contributor | Execution mode | Authorization | Run ID | Contribution / commit |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## Author checklist
 - [ ] Issue exists and scope matches
 - [ ] Coding and architecture standards followed
@@ -30,6 +36,9 @@
 
 ## Reviewer decision
 Decision: pending
+Reviewer identity: pending
+Review context (independent or author-side): pending
+Reviewed commit SHA: pending
 <!-- Record reviewer role/context, exact reviewed commit, findings and GitHub review comment. Re-review after changes. Never claim independent approval for author-side review. Native approval remains mandatory where branch protection requires it. -->
 
 ## Automated engineering quality

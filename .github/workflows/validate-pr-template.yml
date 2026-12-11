@@ -1,0 +1,37 @@
+name: Validate PR template
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Validate template and negative fixtures
+        shell: python
+        run: |
+          from pathlib import Path
+          required = [
+              "## Linked issue", "## Objective and expected outcomes",
+              "## Changes and scope", "## Acceptance criteria and evidence",
+              "## Validation", "## Security and compatibility",
+              "## Risks and rollback", "## Contribution and attribution",
+              "| Contributor | Execution mode | Authorization | Run ID | Contribution / commit |",
+              "## Author checklist", "## Reviewer checklist",
+              "## Reviewer decision", "Reviewer identity: pending",
+              "Review context (independent or author-side): pending",
+              "Reviewed commit SHA: pending", "## Automated engineering quality",
+          ]
+          def validate(content):
+              return [item for item in required if item not in content.splitlines()]
+          content = Path(".github/pull_request_template.md").read_text()
+          missing = validate(content)
+          if missing:
+              raise SystemExit(f"Missing template fields: {missing}")
+          for item in required:
+              if item not in validate(content.replace(item, "")):
+                  raise SystemExit(f"Negative fixture failed: {item}")
+          print("Template and negative fixtures passed")

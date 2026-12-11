@@ -19,7 +19,7 @@
 - [ ] Risks and rollback documented
 
 ## Reviewer checklist
-<!-- Independent reviewer only. Use [N/A] item — reason for genuinely nonapplicable checks. Review applicable inline details and generated report files as part of exact-head CI evidence. -->
+<!-- Technical reviewer only. Separate execution context preferred; label author-side review when unavailable. Use [N/A] item — reason for genuinely nonapplicable checks. Review applicable inline details and generated report files as part of exact-head CI evidence. -->
 - [ ] Acceptance criteria and edge cases reviewed
 - [ ] Architecture and maintainability reviewed
 - [ ] Security and dependency risks reviewed
@@ -30,7 +30,7 @@
 
 ## Reviewer decision
 Decision: pending
-<!-- Record reviewer identity, reviewed commit, findings and actual GitHub review. Re-review after changes. Never self-certify independent approval. -->
+<!-- Record reviewer role/context, exact reviewed commit, findings and GitHub review comment. Re-review after changes. Never claim independent approval for author-side review. Native approval remains mandatory where branch protection requires it. -->
 
 ## Automated engineering quality
 CI evidence pending.

@@ -25,13 +25,16 @@
 - [ ] Risks and rollback documented
 
 ## Reviewer checklist
-<!-- Technical reviewer only. Separate execution context preferred; label author-side review when unavailable. Use [N/A] item — reason for genuinely nonapplicable checks. Review applicable inline details and generated report files as part of exact-head CI evidence. -->
+<!-- Follow https://github.com/Azesp/azesp-governance/blob/main/planning/AGENT-REVIEW-PROTOCOL.md. Technical review is defect discovery, not native approval or merge authority. Challenge assumptions and trace failure paths; do not merely repeat author claims. Technical reviewer only. Separate execution context preferred; label author-side review when unavailable. Use [N/A] item — reason for genuinely nonapplicable checks. Review applicable inline details and generated report files as part of exact-head CI evidence. -->
 - [ ] Acceptance criteria and edge cases reviewed
 - [ ] Architecture and maintainability reviewed
 - [ ] Security and dependency risks reviewed
 - [ ] Tests and negative scenarios reviewed
 - [ ] Exact-head CI evidence reviewed
 - [ ] Compatibility and rollback reviewed
+- [ ] Performance, concurrency and resource ownership reviewed
+- [ ] Licensing, reproducibility and mandatory gates reviewed
+- [ ] Contributor independence and current base verified
 - [ ] No unresolved blocking findings
 
 ## Reviewer decision
@@ -39,6 +42,13 @@ Decision: pending
 Reviewer identity: pending
 Review context (independent or author-side): pending
 Reviewed commit SHA: pending
+Reviewed base SHA: pending
+Reviewer run ID: pending
+Authority evidence: pending
+CI evidence links: pending
+
+## Technical review findings
+<!-- Each finding: ID, severity, file/line or evidence, impact, suggested correction, verification and blocking status. Record counterexamples and untested areas. Use accepted, changes-required, blocked or stale as technical disposition only. No new merge permissions. -->
 <!-- Record reviewer role/context, exact reviewed commit, findings and GitHub review comment. Re-review after changes. Never claim independent approval for author-side review. Native approval remains mandatory where branch protection requires it. -->
 
 ## Automated engineering quality

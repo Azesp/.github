@@ -48,7 +48,10 @@ Authority evidence: pending
 CI evidence links: pending
 
 ## Technical review findings
-<!-- Each finding: ID, severity, file/line or evidence, impact, suggested correction, verification and blocking status. Record counterexamples and untested areas. Use accepted, changes-required, blocked or stale as technical disposition only. No new merge permissions. -->
+<!-- Every human and automated reviewer must use the copyable finding block for each actionable finding. -->
+<!-- https://github.com/Azesp/azesp-governance/blob/main/planning/AGENT-REVIEW-PROTOCOL.md#actionable-findings -->
+<!-- Keep stable IDs. Distinguish verified defects, hypotheses and optional suggestions. Record exact head, evidence, acceptance tests, scope and next actor. -->
+<!-- Authors map IDs to fix commits, tests, evidence and blockers. Independent reviewers resolve or reopen each ID at the new full head SHA. -->
 <!-- Record reviewer role/context, exact reviewed commit, findings and GitHub review comment. Re-review after changes. Never claim independent approval for author-side review. Native approval remains mandatory where branch protection requires it. -->
 
 ## Automated engineering quality

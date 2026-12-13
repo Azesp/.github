@@ -15,6 +15,11 @@ jobs:
         run: |
           from pathlib import Path
           required = [
+              '## Technical review findings',
+              '<!-- Every human and automated reviewer must use the copyable finding block for each actionable finding. -->',
+              '<!-- https://github.com/Azesp/azesp-governance/blob/main/planning/AGENT-REVIEW-PROTOCOL.md#actionable-findings -->',
+              '<!-- Keep stable IDs. Distinguish verified defects, hypotheses and optional suggestions. Record exact head, evidence, acceptance tests, scope and next actor. -->',
+              '<!-- Authors map IDs to fix commits, tests, evidence and blockers. Independent reviewers resolve or reopen each ID at the new full head SHA. -->',
               "## Linked issue", "## Objective and expected outcomes",
               "## Changes and scope", "## Acceptance criteria and evidence",
               "## Validation", "## Security and compatibility",
